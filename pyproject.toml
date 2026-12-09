@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vizio-tv-app-tests"
+version = "0.1.0"
+description = "Python client and pytest suite for accessing and testing apps on a Vizio SmartCast TV"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+]
+
+[project.scripts]
+vizio-tv = "vizio_tv.cli:main"
+vizio-tv-sim = "vizio_tv.simulator:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+markers = [
+    "live: marks tests that require a real Vizio TV on the local network (set VIZIO_TV_IP and VIZIO_AUTH_TOKEN)",
+]
