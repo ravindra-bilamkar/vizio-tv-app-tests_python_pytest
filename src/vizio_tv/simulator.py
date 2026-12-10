@@ -767,62 +767,63 @@ def _render_tv_dashboard_html() -> str:
       Netflix: {
         accent: '#e50914',
         titles: [
-          { title: 'Stranger Signals', video: 'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4' },
-          { title: 'The Crowned Algorithm', video: 'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4' },
-          { title: 'Dark Fiber', video: 'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4' },
+          { title: 'Netflix Official Trailer — For Bigger Blazes', video: 'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4' },
+          { title: 'Netflix Sci-Fi Trailer — Elephants Dream', video: 'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4' },
+          { title: 'Netflix Action Trailer — For Bigger Escapes', video: 'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4' },
         ],
       },
       'Prime Video': {
         accent: '#00a8e1',
         titles: [
-          { title: 'The Boys of Bandwidth', video: 'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4' },
-          { title: 'Fallout Frame', video: 'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4' },
-          { title: 'Reacher Stream', video: 'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4' },
+          { title: 'Prime Video Trailer — Big Buck Bunny', video: 'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4' },
+          { title: 'Prime Video Fantasy Trailer — Sintel', video: 'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4' },
+          { title: 'Prime Video Comedy Trailer — For Bigger Fun', video: 'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4' },
         ],
       },
       Hulu: {
         accent: '#1ce783',
         titles: [
-          { title: 'Only Streams in the Building', video: 'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoy.mp4' },
-          { title: 'The Bear Metal', video: 'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerMeltdowns.mp4' },
-          { title: 'Shogun 4K', video: 'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4' },
+          { title: 'Hulu Original Trailer — For Bigger Joy', video: 'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoy.mp4' },
+          { title: 'Hulu Drama Trailer — For Bigger Meltdowns', video: 'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerMeltdowns.mp4' },
+          { title: 'Hulu Sci-Fi Trailer — Tears of Steel', video: 'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4' },
         ],
       },
       'Disney+': {
         accent: '#113ccf',
         titles: [
-          { title: 'The Mandalorian Cast', video: 'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4' },
-          { title: 'Andor Pixel', video: 'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4' },
-          { title: 'Inside Out 60fps', video: 'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4' },
+          { title: 'Disney+ Adventure Trailer — Sintel', video: 'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4' },
+          { title: 'Disney+ Sci-Fi Trailer — Tears of Steel', video: 'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4' },
+          { title: 'Disney+ Animated Trailer — Big Buck Bunny', video: 'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4' },
         ],
       },
       'Apple TV+': {
         accent: '#a3aaae',
         titles: [
-          { title: 'Severance Buffer', video: 'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/SubaruOutbackOnStreetAndDirt.mp4' },
-          { title: 'Ted Lasso Live', video: 'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4' },
-          { title: 'Silo HDR', video: 'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4' },
+          { title: 'Apple TV+ Feature Trailer — Outback', video: 'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/SubaruOutbackOnStreetAndDirt.mp4' },
+          { title: 'Apple TV+ Comedy Trailer — For Bigger Fun', video: 'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4' },
+          { title: 'Apple TV+ Indie Trailer — Elephants Dream', video: 'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4' },
         ],
       },
       Peacock: {
         accent: '#f5b800',
         titles: [
-          { title: 'The Office Loop', video: 'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoy.mp4' },
-          { title: 'Poker Frame', video: 'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4' },
-          { title: 'Premier League Test', video: 'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/WeAreGoingOnBullrun.mp4' },
+          { title: 'Peacock Comedy Trailer — For Bigger Joy', video: 'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoy.mp4' },
+          { title: 'Peacock Action Trailer — For Bigger Blazes', video: 'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4' },
+          { title: 'Peacock Sports Trailer — Bullrun', video: 'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/WeAreGoingOnBullrun.mp4' },
         ],
       },
       'Pluto TV': {
         accent: '#fff200',
         titles: [
-          { title: 'Live News 24/7', video: 'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/WeAreGoingOnBullrun.mp4' },
-          { title: 'Classic Sci-Fi Channel', video: 'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4' },
-          { title: 'Cinema Stream', video: 'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4' },
+          { title: 'Pluto TV Live Trailer — Bullrun', video: 'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/WeAreGoingOnBullrun.mp4' },
+          { title: 'Pluto TV Sci-Fi Trailer — Tears of Steel', video: 'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4' },
+          { title: 'Pluto TV Movies Trailer — Big Buck Bunny', video: 'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4' },
         ],
       },
     };
 
     let playingItem = null;
+    let lastAutoAppKey = '0:0';
 
     function playTitle(item) {
       playingItem = item;
@@ -938,6 +939,19 @@ def _render_tv_dashboard_html() -> str:
         const val = cur.VALUE || {};
         const appKey = `${val.APP_ID ?? ''}:${val.NAME_SPACE ?? ''}`;
 
+        if (appKey !== lastAutoAppKey) {
+          lastAutoAppKey = appKey;
+          if (String(val.APP_ID) === '0') {
+            playingItem = null;
+          } else if (!isEmbeddable(cur.URL)) {
+            const appName = cur.NAME || 'App';
+            const theme = APP_THEMES[appName];
+            if (theme && theme.titles && theme.titles.length > 0) {
+              playingItem = theme.titles[0];
+            }
+          }
+        }
+
         const stageSig = data.powered_on
           ? (String(val.APP_ID) === '0'
               ? `home:${data.focused_index}`
@@ -992,14 +1006,19 @@ def _render_tv_dashboard_html() -> str:
             };
             if (playingItem) {
               const safeTitle = playingItem.title.replace(/'/g, "\\'");
+              const switcher = theme.titles.map((item) => {
+                const active = item.title === playingItem.title;
+                const payload = JSON.stringify(item).replace(/"/g, '&quot;');
+                return `<button class="rbtn ${active ? 'ok' : ''}" onclick="playTitle(${payload})">${item.title.split('—')[1]?.trim() || item.title}</button>`;
+              }).join('');
               stage.innerHTML = `<div style="flex:1;display:flex;flex-direction:column;gap:8px;margin:10px 0;">
-                <div style="display:flex;justify-content:space-between;align-items:center;">
+                <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
                   <div>
                     <span class="pill" style="background:${theme.accent};color:#000;font-weight:800;">${appName}</span>
                     <strong style="margin-left:8px;">${playingItem.title}</strong>
                   </div>
                   <div style="display:flex;gap:8px;">
-                    <button class="rbtn" onclick="stopPlayback()">Back to ${appName}</button>
+                    ${switcher}
                     <button class="rbtn" onclick="sendKey('home')">Home</button>
                   </div>
                 </div>
@@ -1008,6 +1027,7 @@ def _render_tv_dashboard_html() -> str:
                   src="${playingItem.video}"
                   controls
                   autoplay
+                  muted
                   playsinline
                   onerror="startOfflineFallback(this, '${safeTitle}', '${theme.accent}')"
                   style="width:100%;flex:1;min-height:430px;border:2px solid ${theme.accent};border-radius:8px;background:#000;"
